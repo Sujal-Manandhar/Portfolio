@@ -197,7 +197,7 @@ export const EXPERIENCE: TimelineEntry[] = [
     id: "exp-1",
     title: "Web Developer",
     meta: "Avenir Tech",
-    description: "",
+    description: "12/2025 - 12/2026",
     bullets: [
       "Developed and implemented responsive, high-performance web applications aligned with user requirements.",
       "Collaborated with designers and developers to translate UI/UX concepts into functional, interactive web solutions.",
@@ -207,14 +207,13 @@ export const EXPERIENCE: TimelineEntry[] = [
   },
   {
     id: "exp-2",
-    title: "Fiber Supervisor",
-    meta: "Classic Tech",
+    title: "Education Counsellor",
+    meta: " Rising Path Education Network",
     description: "12/2024 - 11/2025",
     bullets: [
-      "Supervised daily operations to ensure team efficiency and productivity.",
-      "Monitored inventory levels to maintain adequate supplies.",
-      "Maintained accurate records of employee performance, attendance, leave requests, and disciplinary actions.",
-      "Resolved customer complaints in a timely manner while ensuring customer satisfaction.",
+      "Provided career guidance and counselling to students to help them identify suitable academic programs and career opportunities.",
+      "Advised students on university selection, course options, admission requirements and study pathways.",
+      "Assisted students with application procedures, documentation and admission related processes.",
     ],
   },
   {
